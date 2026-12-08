@@ -7,7 +7,7 @@ In this project, the fictional company called Northstar Medical Group faced IAM 
 To solve this problem, I built a Basic Employee Lifecycle Pipeline using Active Directory. I used an RBAC policy to establish structure and ensure users only had access to the systems and resources they needed to perform their job responsibilities. I placed each user in the correct OU and added them to the correct security group. I also simulated a mock ticket where a user was provisioned with the wrong level of access.
 
 ## Video Walkthrough
-[Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
+[[https://www.loom.com/share/b847600509974380888756c0ff932bcd]]
 
 ## Tools Used
 * Windows Server
